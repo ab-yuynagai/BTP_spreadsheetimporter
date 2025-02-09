@@ -1,0 +1,6 @@
+ID,title,description,price,stock,image,author_ID,createdAt,createdBy,modifiedAt,modifiedBy
+6115729,title-6115729,description-6115729,85.22,24,image-6115729,2643688,2013-10-01T23:00:00.000Z,createdBy.3n2xd@example.com,2020-01-05T23:00:00.000Z,modifiedBy.3n2xd@example.net
+6115730,title-6115730,description-6115730,80.21,19,image-6115730,2643687,2023-06-15T23:00:00.000Z,createdBy.3n2xe@example.org,2011-02-10T23:00:00.000Z,modifiedBy.3n2xe@example.org
+6115731,title-6115731,description-6115731,73.87,28,image-6115731,2643687,2007-01-03T23:00:00.000Z,createdBy.3n2xf@example.org,2018-08-04T23:00:00.000Z,modifiedBy.3n2xf@example.org
+6115732,title-6115732,description-6115732,24.23,95,image-6115732,2643685,2004-04-17T23:00:00.000Z,createdBy.3n2xg@example.net,2014-07-19T23:00:00.000Z,modifiedBy.3n2xg@example.com
+6115733,title-6115733,description-6115733,25.17,1,image-6115733,2643686,2012-01-06T23:00:00.000Z,createdBy.3n2xh@example.com,2021-03-11T23:00:00.000Z,modifiedBy.3n2xh@example.net

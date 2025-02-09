@@ -1,0 +1,6 @@
+ID,book_ID,quantity,customerName,customerEmail,status,createdAt,createdBy,modifiedAt,modifiedBy
+8208225,6115730,64,customerName-8208225,customerEmail-8208225,D,2015-04-11T23:00:00.000Z,createdBy.4vxi9@example.org,2001-07-28T23:00:00.000Z,modifiedBy.4vxi9@example.net
+8208226,6115732,77,customerName-8208226,customerEmail-8208226,P,2009-01-02T23:00:00.000Z,createdBy.4vxia@example.org,2017-04-16T23:00:00.000Z,modifiedBy.4vxia@example.com
+8208227,6115730,3,customerName-8208227,customerEmail-8208227,N,2013-03-26T23:00:00.000Z,createdBy.4vxib@example.org,2005-03-21T23:00:00.000Z,modifiedBy.4vxib@example.net
+8208228,6115732,76,customerName-8208228,customerEmail-8208228,N,2000-04-25T23:00:00.000Z,createdBy.4vxic@example.org,2006-08-30T23:00:00.000Z,modifiedBy.4vxic@example.org
+8208229,6115730,10,customerName-8208229,customerEmail-8208229,P,2019-03-14T23:00:00.000Z,createdBy.4vxid@example.com,2020-03-02T23:00:00.000Z,modifiedBy.4vxid@example.net

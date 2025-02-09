@@ -1,0 +1,179 @@
+using BookshopService as service from '../srv/service';
+
+// Books Annotations
+annotate service.Books with @(
+    UI.HeaderInfo : {
+        TypeName : 'Book',
+        TypeNamePlural : 'Books',
+        Title : { Value : title },
+        Description : { Value : description }
+    },
+    UI.LineItem : [
+        { Value : ID },
+        { Value : title },
+        { Value : author.name, Label: 'Author' },
+        { Value : price },
+        { Value : stock }
+    ],
+    UI.SelectionFields : [
+        ID,
+        title,
+        price,
+        author_ID,
+        stock
+    ],
+    UI.Facets : [
+        {
+            $Type : 'UI.ReferenceFacet',
+            Label : 'General Information',
+            Target : '@UI.FieldGroup#GeneralInfo'
+        },
+        {
+            $Type : 'UI.ReferenceFacet',
+            Label : 'Administrative Data',
+            Target : '@UI.FieldGroup#Admin'
+        },
+        {
+            $Type : 'UI.ReferenceFacet',
+            Label : 'Orders',
+            Target : 'orders/@UI.LineItem'
+        }
+    ],
+    UI.FieldGroup #GeneralInfo : {
+        Data : [
+            { Value : title },
+            { Value : description },
+            { Value : author_ID },
+            { Value : price },
+            { Value : stock },
+            { Value : image }
+        ]
+    },
+    UI.FieldGroup #Admin : {
+        Data : [
+            { Value : createdAt },
+            { Value : createdBy },
+            { Value : modifiedAt },
+            { Value : modifiedBy }
+        ]
+    }
+);
+
+// Authors Annotations
+annotate service.Authors with @(
+    UI.HeaderInfo : {
+        TypeName : 'Author',
+        TypeNamePlural : 'Authors',
+        Title : { Value : name },
+        Description : { Value : biography }
+    },
+    UI.LineItem : [
+        { Value : ID },
+        { Value : name },
+        { Value : createdAt }
+    ],
+    UI.SelectionFields : [
+        ID,
+        name
+    ],
+    UI.Facets : [
+        {
+            $Type : 'UI.ReferenceFacet',
+            Label : 'General Information',
+            Target : '@UI.FieldGroup#GeneralInfo'
+        },
+        {
+            $Type : 'UI.ReferenceFacet',
+            Label : 'Books',
+            Target : 'books/@UI.LineItem'
+        },
+        {
+            $Type : 'UI.ReferenceFacet',
+            Label : 'Administrative Data',
+            Target : '@UI.FieldGroup#Admin'
+        }
+    ],
+    UI.FieldGroup #GeneralInfo : {
+        Data : [
+            { Value : name },
+            { Value : biography }
+        ]
+    },
+    UI.FieldGroup #Admin : {
+        Data : [
+            { Value : createdAt },
+            { Value : createdBy },
+            { Value : modifiedAt },
+            { Value : modifiedBy }
+        ]
+    }
+);
+
+// Orders Annotations
+annotate service.Orders with @(
+    UI.HeaderInfo : {
+        TypeName : 'Order',
+        TypeNamePlural : 'Orders',
+        Title : { Value : ID },
+        Description : { Value : customerName }
+    },
+    UI.LineItem : [
+        { Value : ID },
+        { Value : book.title, Label: 'Book' },
+        { Value : quantity },
+        { Value : customerName },
+        { Value : customerEmail }
+    ],
+    UI.SelectionFields : [
+        ID,
+        book_ID,
+        customerName,
+        status
+    ],
+    UI.Facets : [
+        {
+            $Type : 'UI.ReferenceFacet',
+            Label : 'General Information',
+            Target : '@UI.FieldGroup#GeneralInfo'
+        },
+        {
+            $Type : 'UI.ReferenceFacet',
+            Label : 'Administrative Data',
+            Target : '@UI.FieldGroup#Admin'
+        }
+    ],
+    UI.FieldGroup #GeneralInfo : {
+        Data : [
+            { Value : book_ID },
+            { Value : quantity },
+            { Value : customerName },
+            { Value : customerEmail },
+            { Value : status }
+        ]
+    },
+    UI.FieldGroup #Admin : {
+        Data : [
+            { Value : createdAt },
+            { Value : createdBy },
+            { Value : modifiedAt },
+            { Value : modifiedBy }
+        ]
+    }
+);
+
+// Status value help for Orders
+annotate service.Orders with {
+    status @(
+        Common.ValueList : {
+            $Type : 'Common.ValueListType',
+            CollectionPath : 'Orders',
+            Parameters : [
+                {
+                    $Type : 'Common.ValueListParameterOut',
+                    LocalDataProperty : status,
+                    ValueListProperty : 'status'
+                }
+            ]
+        }
+    );
+} 
