@@ -176,4 +176,34 @@ annotate service.Orders with {
             ]
         }
     );
-} 
+}
+
+// Books title annotations
+annotate service.Books with {
+    ID          @title: 'Book ID';
+    title       @title: 'Book Title';
+    description @title: 'Description';
+    price       @title: 'Price';
+    stock       @title: 'Stock';
+    image       @title: 'Image URL';
+    author      @Common.Label: 'Author';
+    orders      @Common.Label: 'Orders';
+};
+
+// Authors title annotations
+annotate service.Authors with {
+    ID          @title: 'Author ID';
+    name        @title: 'Author Name';
+    biography   @title: 'Biography';
+    books       @Common.Label: 'Books';
+};
+
+// Orders title annotations
+annotate service.Orders with {
+    ID            @title: 'Order ID';
+    book          @Common.Label: 'Book';
+    quantity      @title: 'Quantity';
+    customerName  @title: 'Customer Name';
+    customerEmail @title: 'Customer Email';
+    status        @title: 'Status';
+}; 
