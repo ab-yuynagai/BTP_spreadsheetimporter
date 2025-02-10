@@ -7,6 +7,7 @@
   "private": true,
   "dependencies": {
     "@sap/cds": "^8",
+    "@sap/cds-dk": "^8.7.1",
     "express": "^4"
   },
   "devDependencies": {
@@ -18,12 +19,17 @@
   "scripts": {
     "start": "cds-serve",
     "watch": "cds watch",
-    "watch-book": "cds watch --open book/webapp/index.html?sap-ui-xx-viewCache=false"
+    "watch-book": "cds watch --open book/webapp/index.html?sap-ui-xx-viewCache=false\\&sap-ui-language=en"
+  },
+  "cds": {
+    "fiori": {
+      "bypass_draft": true
+    }
   },
   "sapux": [
     "app/book"
   ],
   "workspaces": [
-    "app/book"
+    "app/*"
   ]
 }

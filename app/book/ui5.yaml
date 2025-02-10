@@ -14,10 +14,22 @@ server:
           path:
             - /resources
             - /test-resources
-          url: https://sapui5.hana.ondemand.com
+          url: https://ui5.sap.com
     - name: fiori-tools-appreload
       afterMiddleware: compression
       configuration:
         port: 35729
         path: webapp
         delay: 300
+    # only needed for internal testing!
+    # - name: ui5-middleware-ui5
+    #   afterMiddleware: compression
+    #   configuration:
+    #     modules:
+    #       ui5-cc-spreadsheetimporter:
+    #         configFile: "ui5-serve.yaml"
+    # - name: ui5-tooling-modules-middleware
+    #   afterMiddleware: compression
+    #   configuration:
+    #     addToNamespace: true
+    #     prependPathMappings: true

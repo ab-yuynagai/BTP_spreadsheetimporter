@@ -5,6 +5,7 @@ using {
 
 namespace my.bookshop;
 
+@odata.draft.enabled
 entity Books: cuid, managed {
   key ID : Integer;
   title  : String(100);
