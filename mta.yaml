@@ -8,7 +8,7 @@ modules:
     path: gen/srv
     requires:
       - name: incident-management-db
-      - name: spreadsheet-xsuaa
+      # - name: spreadsheet-xsuaa
     build-parameters:
       builder: npm
       ignore: ["node_modules/"]
@@ -19,15 +19,15 @@ modules:
     requires:
       - name: incident-management-db
 
-  - name: approuter
-    type: approuter.nodejs
-    path: approuter
-    parameters:
-      disk-quota: 256M
-      memory: 256M
-    requires:
-      - name: spreadsheet-srv
-      - name: spreadsheet-xsuaa
+  # - name: approuter
+  #   type: approuter.nodejs
+  #   path: approuter
+  #   parameters:
+  #     disk-quota: 256M
+  #     memory: 256M
+  #   requires:
+  #     - name: spreadsheet-srv
+  #     - name: spreadsheet-xsuaa
 
 resources:
   - name: incident-management-db
@@ -35,16 +35,16 @@ resources:
     parameters:
       service-name: incident-management-db
 
-  - name: spreadsheet-xsuaa
-    type: com.sap.xs.uaa
-    parameters:
-      path: ./xs-security.json
-      config:
-        xsappname: spreadsheet-update-app
-        tenant-mode: dedicated
+  # - name: spreadsheet-xsuaa
+  #   type: com.sap.xs.uaa
+  #   parameters:
+  #     path: ./xs-security.json
+  #     config:
+  #       xsappname: spreadsheet-update-app
+  #       tenant-mode: dedicated
 
-  - name: spreadsheet-destination
-    type: org.cloudfoundry.managed-service
-    parameters:
-      service: destination
-      service-plan: lite
+  # - name: spreadsheet-destination
+  #   type: org.cloudfoundry.managed-service
+  #   parameters:
+  #     service: destination
+  #     service-plan: lite

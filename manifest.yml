@@ -6,6 +6,5 @@ applications:
     buildpacks:
       - nodejs_buildpack
     services:
-      - spreadsheet-xsuaa
+      # - spreadsheet-xsuaa
       - incident-management
-      - spreadsheet-destination
