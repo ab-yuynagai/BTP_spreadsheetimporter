@@ -1,0 +1,11 @@
+{
+    "authenticationMethod": "route",
+    "routes": [
+      {
+        "source": "^/odata/(.*)$",
+        "destination": "spreadsheet-destination",
+        "csrfProtection": true
+      }
+    ]
+  }
+  

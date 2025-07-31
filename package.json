@@ -8,6 +8,7 @@
   "dependencies": {
     "@sap/cds": "^8",
     "@sap/cds-dk": "^8.7.1",
+    "@sap/xssec": "^4.9.0",
     "express": "^4"
   },
   "devDependencies": {
@@ -24,6 +25,11 @@
   "cds": {
     "fiori": {
       "bypass_draft": true
+    },
+    "requires": {
+      "auth": {
+        "kind": "xsuaa"
+      }
     }
   },
   "sapux": [

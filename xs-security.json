@@ -1,0 +1,22 @@
+{
+    "xsappname": "spreadsheet-update-app",
+    "tenant-mode": "dedicated",
+    "scopes": [
+      {
+        "name": "$XSAPPNAME.User",
+        "description": "User Scope"
+      }
+    ],
+    "authorities": [],
+    "attributes": [],
+    "role-templates": [
+      {
+        "name": "User",
+        "description": "User Role",
+        "scope-references": [
+          "$XSAPPNAME.User"
+        ]
+      }
+    ]
+  }
+  

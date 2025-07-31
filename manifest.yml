@@ -1,0 +1,11 @@
+---
+applications:
+  - name: spreadsheet-update
+    path: .
+    memory: 512M
+    buildpacks:
+      - nodejs_buildpack
+    services:
+      - spreadsheet-xsuaa
+      - incident-management
+      - spreadsheet-destination
