@@ -1,0 +1,2 @@
+sap.ui.require(["sap/fe/test/JourneyRunner","book/test/integration/FirstJourney","book/test/integration/pages/BooksList","book/test/integration/pages/BooksObjectPage"],function(e,o,t,n){"use strict";var e=new e({launchUrl:sap.ui.require.toUrl("book")+"/index.html"});e.run({pages:{onTheBooksList:t,onTheBooksObjectPage:n}},o.run)});
+//# sourceMappingURL=opaTests.qunit.js.map

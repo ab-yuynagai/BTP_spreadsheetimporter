@@ -8,14 +8,13 @@
     "sapui5"
   ],
   "main": "webapp/index.html",
-  "dependencies": {
-    "ui5-cc-spreadsheetimporter": "1.7.2"
-  },
   "devDependencies": {
-    "@sap/ux-ui5-tooling": "1",
-    "@ui5/cli": "^4"
+    "@sap/ux-ui5-tooling": "^1.18.3",
+    "@ui5/cli": "^4.0.22",
+    "ui5-cc-spreadsheetimporter": "^2.3.0"
   },
   "scripts": {
+    "build": "ui5 build --all",
     "deploy-config": "npx -p @sap/ux-ui5-tooling fiori add deploy-config cf"
   }
 }

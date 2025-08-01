@@ -1,0 +1,16 @@
+specVersion: '2.2'
+metadata:
+  name: book
+
+resources:
+  configuration:
+    paths:
+      webapp: dist
+      dist: dist
+      manifest: dist/manifest.json
+      xsapp: xs-app.json
+      ui5app: dist
+      ui5appArchive: book.zip
+      html5RepoService: html5-repo-host
+      html5RepoRuntime: html5-repo-runtime
+      deployConfig: ui5-deploy.yaml

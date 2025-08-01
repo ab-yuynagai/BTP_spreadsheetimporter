@@ -4,6 +4,17 @@ specVersion: "3.1"
 metadata:
   name: book
 type: application
+builder:
+  resources:
+    excludes:
+      - "/test/**"
+  # customTasks:
+  #   - name: generateManifestBundle
+  #     afterTask: generateVersionInfo
+  #   - name: generateCachebusterInfo
+  #     afterTask: generateManifestBundle
+  # settings:
+  #   outputPath: dist
 server:
   customMiddleware:
     - name: fiori-tools-proxy

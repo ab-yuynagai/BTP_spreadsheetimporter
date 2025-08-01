@@ -37,9 +37,63 @@ modules:
           name: srv-api
           url: ~{srv-url}
           forwardAuthToken: false
+      - name: html5-repo-runtime
+        group: destinations
+        properties:
+          name: html5-repo-runtime
+          forwardAuthToken: true
+          url: https://html5apps-c88fde64trial.dispatcher.us10.hana.ondemand.com
+
+  - name: book-html5-module
+    type: html5
+    path: app/book
+    build-parameters:
+      builder: custom
+      commands:
+        - npm install
+        - npx ui5 build --all
+    requires:
+      - name: html5-repo-host
+    parameters:
+      disk-quota: 512M
+      memory: 256M
+      buildpack: nodejs_buildpack
+      keep-existing-routes: true
+      no-start: true
+
+  - name: book-html5-content
+    type: com.sap.application.content
+    path: .
+    requires:
+      - name: html5-repo-host
+        parameters:
+          content-target: true
+      - name: book-html5-module
+        parameters:
+          name: book
+    build-parameters:
+      build-result: resources
+      requires:
+        - artifacts:
+            - book.zip
+          name: book-html5-module
+          target-path: resources/
+
 
 resources:
   - name: incident-management-db
     type: org.cloudfoundry.existing-service
     parameters:
       service-name: incident-management-db
+
+  - name: html5-repo-host
+    type: org.cloudfoundry.managed-service
+    parameters:
+      service: html5-apps-repo
+      service-plan: app-host
+
+  - name: html5-repo-runtime
+    type: org.cloudfoundry.managed-service
+    parameters:
+      service: html5-apps-repo
+      service-plan: app-runtime
