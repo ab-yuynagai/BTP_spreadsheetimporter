@@ -42,7 +42,14 @@ modules:
         properties:
           name: html5-repo-runtime
           forwardAuthToken: true
-          url: https://html5apps-c88fde64trial.dispatcher.us10.hana.ondemand.com
+          url: https://html5apps-c88fde64trial.dispatcher.us10.hana.ondemand.com    
+      - name: spreadsheetDestination
+        group: destinations
+        properties:
+          name: spreadsheetDestination
+          url: https://c88fde64trial-dev-btp-spreadsheet-srv.cfapps.us10-001.hana.ondemand.com
+          forwardAuthToken: true
+
 
   - name: book-html5-module
     type: html5
@@ -79,6 +86,25 @@ modules:
           name: book-html5-module
           target-path: resources/
 
+  - name: book-content
+    type: com.sap.application.content
+    path: .
+    requires:
+      - name: book-html5-content
+        parameters:
+          content-target: true
+    parameters:
+      content:
+        app:
+          id: book
+          name: Book
+          description: Book Management App
+          html5AppName: book
+          destination: spreadsheetDestination
+          applicationType: URL
+          url: /book/index.html
+
+
 
 resources:
   - name: incident-management-db
@@ -97,3 +123,9 @@ resources:
     parameters:
       service: html5-apps-repo
       service-plan: app-runtime
+ 
+  - name: spreadsheetDestination
+    type: org.cloudfoundry.managed-service
+    parameters:
+      service: destination
+      service-plan: lite

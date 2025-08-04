@@ -20,9 +20,9 @@
     "cds-plugin-ui5": "0.12.0"
   },
   "scripts": {
-    "start": "cds-serve",
     "watch": "cds watch",
-    "watch-book": "cds watch --open book/webapp/index.html?sap-ui-xx-viewCache=false\\&sap-ui-language=en"
+    "watch-book": "cds watch --open book/webapp/index.html?sap-ui-xx-viewCache=false\\&sap-ui-language=en",    
+    "start": "cds run"
   },
   "cds": {
     "fiori": {

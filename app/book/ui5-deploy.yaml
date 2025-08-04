@@ -14,3 +14,10 @@ resources:
       html5RepoService: html5-repo-host
       html5RepoRuntime: html5-repo-runtime
       deployConfig: ui5-deploy.yaml
+
+builder:
+  customTasks:
+    - name: deploy-to-html5-repo
+      afterTask: generateCachebusterInfo
+      configuration:
+        deploy_mode: html5-repo
