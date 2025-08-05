@@ -35,7 +35,8 @@ modules:
         group: destinations
         properties:
           name: srv-api
-          url: ~{srv-url}
+          # url: ~{srv-url}
+          url: https://c88fde64trial-dev-btp-spreadsheet-srv.cfapps.us10-001.hana.ondemand.com
           forwardAuthToken: false
       - name: html5-repo-runtime
         group: destinations
@@ -103,6 +104,7 @@ modules:
           destination: spreadsheetDestination
           applicationType: URL
           url: /book/index.html
+          visibility: public
 
 
 

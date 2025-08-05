@@ -3,7 +3,7 @@
   "routes": [
     {
       "source": "^/book/(.*)$",
-      "target": "$1",
+      "target": "/book/$1",
       "destination": "html5-repo-runtime",
       "authenticationType": "none"
     },
@@ -22,8 +22,9 @@
     {
       "source": "/html5/(.*)",
       "target": "/html5/$1",
-      "service": "html5-apps-repo-rt",
+      "service": "html5-repo-runtime",
       "authenticationType": "none"
     }
-  ]
+  ],
+  "welcomeFile": "/book/index.html"
 }
