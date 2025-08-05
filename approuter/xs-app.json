@@ -2,6 +2,12 @@
   "authenticationMethod": "none",
   "routes": [
     {
+      "source": "^/book/(.*)$",
+      "target": "$1",
+      "destination": "html5-repo-runtime",
+      "authenticationType": "none"
+    },
+    {
       "source": "^/app/(.*)$",
       "target": "/app/$1",
       "localDir": "resources/app",
@@ -12,7 +18,7 @@
       "target": "/odata/$1",
       "destination": "srv-api",
       "authenticationType": "none"
-    },
+    },  
     {
       "source": "/html5/(.*)",
       "target": "/html5/$1",

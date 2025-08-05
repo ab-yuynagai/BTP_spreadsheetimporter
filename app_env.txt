@@ -1,0 +1,134 @@
+Getting env variables for app approuter in org c88fde64trial / space dev_BTP as yuynagai@abeam.com...
+System-Provided:
+VCAP_SERVICES: {
+  "destination": [
+    {
+      "binding_guid": "89dfd8ee-66eb-4364-9ec8-6a20704f146c",
+      "binding_name": null,
+      "credentials": {
+        "clientid": "sb-clone3518f2668ead4d5e9b1b525d5f59597d!b478302|destination-xsappname!b62",
+        "clientsecret": "89dfd8ee-66eb-4364-9ec8-6a20704f146c$F7A4KwLF8GgyZjnmkhsRHgREcf7bqHZURWw4eQpUJiQ=",
+        "credential-type": "binding-secret",
+        "identityzone": "c88fde64trial",
+        "instanceid": "3518f266-8ead-4d5e-9b1b-525d5f59597d",
+        "tenantid": "416f2a83-52bf-422e-8337-0d88fa2c3d1d",
+        "tenantmode": "dedicated",
+        "token-type": [
+          "xsuaa"
+        ],
+        "uaadomain": "authentication.us10.hana.ondemand.com",
+        "uri": "https://destination-configuration.cfapps.us10.hana.ondemand.com",
+        "url": "https://c88fde64trial.authentication.us10.hana.ondemand.com",
+        "verificationkey": "-----BEGIN PUBLIC KEY-----\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAvlGjy4LZ3LGeS8AkmcCy\n8Dmu4czVuqnWPLlvLP0MApxFmVp9zci+CUbLoDL7Q+Rk4SlZAKzWbbQJqWAU/cU0\nVsbahGlbl2vNwIJjBoqN2r3FgXD1KDhDBL440jwxiC3hqwLplBMaDYUK2AyLTBf0\ns+aqItu0Ei5GAxKXL47s1pvGnEoHOwmZupjM2qgJ3XC2IZESXCpxR/4OjSDpV0Ep\nAMAvLl+BNu6T85ax1ttkqpjXg/mTaW10QjGh2ItgK0Ll3RwmAYVmGj6eWTdeUG0I\nOgI/2MkVe+Xxid79WiHQ0a8DVNUPCOCTNu8cE4ZrqSDlu9Jt/RSq1Ds/4IDI0Hnc\n+QIDAQAB\n-----END PUBLIC KEY-----",
+        "xsappname": "clone3518f2668ead4d5e9b1b525d5f59597d!b478302|destination-xsappname!b62"
+      },
+      "instance_guid": "3518f266-8ead-4d5e-9b1b-525d5f59597d",
+      "instance_name": "spreadsheetDestination",
+      "label": "destination",
+      "name": "spreadsheetDestination",
+      "plan": "lite",
+      "provider": null,
+      "syslog_drain_url": null,
+      "tags": [
+        "destination",
+        "conn",
+        "connsvc"
+      ],
+      "volume_mounts": []
+    }
+  ],
+  "html5-apps-repo": [
+    {
+      "binding_guid": "7eca048a-8cc1-485e-8f3d-8c024dffb3d6",
+      "binding_name": null,
+      "credentials": {
+        "grant_type": "client_credentials",
+        "saasregistryenabled": true,
+        "sap.cloud.service": "html5-apps-repo-rt",
+        "uaa": {
+          "apiurl": "https://api.authentication.us10.hana.ondemand.com",
+          "clientid": "sb-bae998be-82a8-471b-a3d9-8763161b4a2e!b478302|html5-apps-repo-uaa!b424",
+          "clientsecret": "7eca048a-8cc1-485e-8f3d-8c024dffb3d6$WaQgCE_f526JcnukyTfaZu3akFDh2MMILu83Ej7AS3A=",
+          "credential-type": "binding-secret",
+          "identityzone": "c88fde64trial",
+          "identityzoneid": "416f2a83-52bf-422e-8337-0d88fa2c3d1d",
+          "sburl": "https://internal-xsuaa.authentication.us10.hana.ondemand.com",
+          "serviceInstanceId": "bae998be-82a8-471b-a3d9-8763161b4a2e",
+          "subaccountid": "416f2a83-52bf-422e-8337-0d88fa2c3d1d",
+          "tenantid": "416f2a83-52bf-422e-8337-0d88fa2c3d1d",
+          "tenantmode": "dedicated",
+          "uaadomain": "authentication.us10.hana.ondemand.com",
+          "url": "https://c88fde64trial.authentication.us10.hana.ondemand.com",
+          "verificationkey": "-----BEGIN PUBLIC KEY-----\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAvlGjy4LZ3LGeS8AkmcCy\n8Dmu4czVuqnWPLlvLP0MApxFmVp9zci+CUbLoDL7Q+Rk4SlZAKzWbbQJqWAU/cU0\nVsbahGlbl2vNwIJjBoqN2r3FgXD1KDhDBL440jwxiC3hqwLplBMaDYUK2AyLTBf0\ns+aqItu0Ei5GAxKXL47s1pvGnEoHOwmZupjM2qgJ3XC2IZESXCpxR/4OjSDpV0Ep\nAMAvLl+BNu6T85ax1ttkqpjXg/mTaW10QjGh2ItgK0Ll3RwmAYVmGj6eWTdeUG0I\nOgI/2MkVe+Xxid79WiHQ0a8DVNUPCOCTNu8cE4ZrqSDlu9Jt/RSq1Ds/4IDI0Hnc\n+QIDAQAB\n-----END PUBLIC KEY-----",
+          "xsappname": "bae998be-82a8-471b-a3d9-8763161b4a2e!b478302|html5-apps-repo-uaa!b424",
+          "zoneid": "416f2a83-52bf-422e-8337-0d88fa2c3d1d"
+        },
+        "uri": "https://html5-apps-repo-rt.cfapps.us10.hana.ondemand.com",
+        "vendor": "SAP"
+      },
+      "instance_guid": "bae998be-82a8-471b-a3d9-8763161b4a2e",
+      "instance_name": "html5-repo-runtime",
+      "label": "html5-apps-repo",
+      "name": "html5-repo-runtime",
+      "plan": "app-runtime",
+      "provider": null,
+      "syslog_drain_url": null,
+      "tags": [
+        "html5appsrepo",
+        "html5-apps-repo-rt",
+        "html5-apps-rt",
+        "html5-apps-repo-dt",
+        "html5-apps-dt"
+      ],
+      "volume_mounts": []
+    }
+  ]
+}
+
+
+VCAP_APPLICATION: {
+  "application_id": "9627f3fc-b0d2-4db6-8aef-6008113aead6",
+  "application_name": "approuter",
+  "application_uris": [
+    "c88fde64trial-dev-btp-approuter.cfapps.us10-001.hana.ondemand.com"
+  ],
+  "cf_api": "https://api.cf.us10-001.hana.ondemand.com",
+  "limits": {
+    "fds": 32768
+  },
+  "name": "approuter",
+  "organization_id": "e0265e77-e79f-4901-8a0c-770131da1950",
+  "organization_name": "c88fde64trial",
+  "space_id": "237ad1ae-2dd3-48cd-9927-c69c25c30777",
+  "space_name": "dev_BTP",
+  "uris": [
+    "c88fde64trial-dev-btp-approuter.cfapps.us10-001.hana.ondemand.com"
+  ],
+  "users": null
+}
+
+
+User-Provided:
+DEPLOY_ATTRIBUTES: {
+  "app-content-digest" : "2E2915F1A6FED867DF6A8F749689324F"
+}
+destinations: [ {
+  "forwardAuthToken" : false,
+  "name" : "srv-api",
+  "url" : "https://c88fde64trial-dev-btp-spreadsheet-srv.cfapps.us10-001.hana.ondemand.com"
+}, {
+  "forwardAuthToken" : true,
+  "name" : "html5-repo-runtime",
+  "url" : "https://html5apps-c88fde64trial.dispatcher.us10.hana.ondemand.com"
+}, {
+  "forwardAuthToken" : true,
+  "name" : "spreadsheetDestination",
+  "url" : "https://c88fde64trial-dev-btp-spreadsheet-srv.cfapps.us10-001.hana.ondemand.com"
+} ]
+
+Running Environment Variable Groups:
+LOG4J_FORMAT_MSG_NO_LOOKUPS: true
+
+Staging Environment Variable Groups:
+LOG4J_FORMAT_MSG_NO_LOOKUPS: true
+
